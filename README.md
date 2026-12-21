@@ -23,10 +23,10 @@
 
 ## 💥 Repo-Level Issue Resolution
 - Evaluating Code Slop in Long-Horizon Coding Agents [2026-COLM-Workshop] [[📄 paper](https://openreview.net/forum?id=VLgFkLRUfV)]
-- SkillForge: Self-Distilling Agents for Project-Specific Issue Resolution [2026-08-arXiv] [[📄 paper](https://arxiv.org/abs/2608.18933)] [[🔗 repo](https://github.com/cslsolow/SkillForge)]
+- SkillForge: Self-Distilling Agents for Project-Specific Issue Resolution [2027-ICSE] [[📄 paper](https://arxiv.org/abs/2608.18933)] [[🔗 repo](https://github.com/cslsolow/SkillForge)]
 - LLM Agents Can See Code Repositories [2026-ASE] [[📄 paper](https://arxiv.org/abs/2606.14061)] [[🔗 repo](https://github.com/cslsolow/SeeRepo)]
 - Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models [2026-07-arXiv] [[📄 paper](https://arxiv.org/abs/2607.12463)] [[🔗 repo](https://github.com/TIGER-AI-Lab/FIM-Midtraining)]
-- Know Before Fix: QA-Driven Repository Knowledge Acquisition for Software Issue Resolution [2026-07-arXiv] [[📄 paper](https://arxiv.org/abs/2607.11111)] [[🔗 repo](https://github.com/LionLin2003/ACQUIRE)]
+- Know Before Fix: QA-Driven Repository Knowledge Acquisition for Software Issue Resolution [2027-ICSE] [[📄 paper](https://arxiv.org/abs/2607.11111)] [[🔗 repo](https://github.com/LionLin2003/ACQUIRE)]
 - Steer, Don't Solve: Training Small Critic Models for Large Code Agents [2026-06-arXiv] [[📄 paper](https://arxiv.org/abs/2606.21811)] [[🔗 repo](https://github.com/shubhamrgandhi/critic-training)]
 - DeNovoSWE: Scaling Long-Horizon Environments for Generating Entire Repositories from Scratch [2026-06-arXiv] [[📄 paper](https://arxiv.org/abs/2606.10728)] [[🔗 repo](https://github.com/AweAI-Team/DeNovoSWE)]
 - SWE-AGILE: A Software Agent Framework for Efficiently Managing Dynamic Reasoning Context [2026-ACL-Findings] [[📄 paper](https://arxiv.org/abs/2604.11716)]
