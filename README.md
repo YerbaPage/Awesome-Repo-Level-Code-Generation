@@ -18,6 +18,7 @@
 - [🧪 Repo-Level Unit Test Generation](#-repo-level-unit-test-generation)
 - [🔍 Repo-Level Code QA](#-repo-level-code-qa)
 - [👩‍💻 Repo-Level Issue Task Synthesis](#-repo-level-issue-task-synthesis)
+- [🤝 Proactive and User-Aligned Coding](#-proactive-and-user-aligned-coding)
 - [📊 Datasets and Benchmarks](#-datasets-and-benchmarks)
 - [Star History](#star-history)
 
@@ -231,6 +232,19 @@
 - Synthesizing Verifiable Bug-Fix Data to Enable Large Language Models in Resolving Real-World Bugs [2025-04-arXiv] [[📄 paper](https://arxiv.org/abs/2504.14757v1)] [[🔗 repo](https://github.com/FSoft-AI4Code/SWE-Synth)]
 - Training Software Engineering Agents and Verifiers with SWE-Gym [2024-12-arXiv] [[📄 paper](https://arxiv.org/pdf/2412.21139)] [[🔗 repo](https://github.com/SWE-Gym/SWE-Gym)]
 
+## 🤝 Proactive and User-Aligned Coding
+- SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations [2026-11-arXiv] [[📄 paper](https://arxiv.org/abs/2611.20218)] [[🔗 repo](https://github.com/TokenWave-AI/swe-cowork-bench)]
+- Benchmarking Coding Agents under Evolving Requirements [2026-10-arXiv] [[📄 paper](https://arxiv.org/abs/2610.35488)]
+- Coding-Agent Benchmarks Should Match Their Users' Task Flows [2026-10-arXiv] [[📄 paper](https://arxiv.org/abs/2610.09633)] [[🔗 repo](https://github.com/JetBrains-Research/SWE-TaskFlow-Generation-Public)]
+- Active-SWE: Benchmarking Coding Agents for Proactive Bug Fixing without Issue Reports [2026-08-arXiv] [[📄 paper](https://arxiv.org/abs/2608.04682)] [[🔗 repo](https://github.com/XLearning-SCU/Active-SWE)]
+- Fewer Clarifications, Better Code: Benchmarking Cross-Session Personalized Ambiguity Adaptation in Coding Assistants [2026-07-arXiv] [[📄 paper](https://arxiv.org/abs/2607.26611)]
+- Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions [2026-07-arXiv] [[📄 paper](https://arxiv.org/abs/2607.02294)]
+- SWE-INTERACT: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions [2026-06-arXiv] [[📄 paper](https://arxiv.org/abs/2606.30573)] [[🔗 repo](https://github.com/scaleapi/SWE-Interact)]
+- SWE-Together: Evaluating Coding Agents in Interactive User Sessions [2026-06-arXiv] [[📄 paper](https://arxiv.org/abs/2606.29957)] [[🔗 repo](https://github.com/Togetherbench/SWE-Together)]
+- Asuka-Bench: Benchmarking Code Agents on Underspecified User Intent and Multi-Round Refinement [2026-06-arXiv] [[📄 paper](https://arxiv.org/abs/2606.05920)]
+- Agentic Coding Needs Proactivity, Not Just Autonomy [2026-05-arXiv] [[📄 paper](https://arxiv.org/abs/2605.06717)]
+- ToM-SWE: User Mental Modeling for Software Engineering Agents [2026-ICML] [[📄 paper](https://proceedings.mlr.press/v306/zhou26f.html)] [[🔗 repo](https://github.com/OpenHands/ToM-SWE)]
+- Ambig-SWE: Interactive Agents to Overcome Underspecificity in Software Engineering [2026-ICLR] [[📄 paper](https://arxiv.org/abs/2502.13069)] [[🔗 repo](https://github.com/sani903/InteractiveSWEAgents)]
 
 ## 📊 Datasets and Benchmarks
 
