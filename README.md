@@ -243,6 +243,7 @@
 - SWE-Together: Evaluating Coding Agents in Interactive User Sessions [2026-06-arXiv] [[📄 paper](https://arxiv.org/abs/2606.29957)] [[🔗 repo](https://github.com/Togetherbench/SWE-Together)]
 - Asuka-Bench: Benchmarking Code Agents on Underspecified User Intent and Multi-Round Refinement [2026-06-arXiv] [[📄 paper](https://arxiv.org/abs/2606.05920)]
 - Agentic Coding Needs Proactivity, Not Just Autonomy [2026-05-arXiv] [[📄 paper](https://arxiv.org/abs/2605.06717)]
+- An Empirical Study of Proactive Coding Assistants in Real-World Software Development [2026-05-arXiv] [[📄 paper](https://arxiv.org/abs/2605.05700)] [[🔗 repo](https://github.com/THU-Agent/ProCodeBench)]
 - ToM-SWE: User Mental Modeling for Software Engineering Agents [2026-ICML] [[📄 paper](https://proceedings.mlr.press/v306/zhou26f.html)] [[🔗 repo](https://github.com/OpenHands/ToM-SWE)]
 - Ambig-SWE: Interactive Agents to Overcome Underspecificity in Software Engineering [2026-ICLR] [[📄 paper](https://arxiv.org/abs/2502.13069)] [[🔗 repo](https://github.com/sani903/InteractiveSWEAgents)]
 
